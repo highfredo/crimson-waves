@@ -29,7 +29,15 @@ const modifiers = [
     nombre: "Zapatos",
     descripcion: "Un zapato",
     effects: {
-      atletismo: "+2",
+      atletismo: "+2+2d4",
+    },
+  },
+  {
+    type: 'object',
+    nombre: "Guantes",
+    descripcion: "Un guante",
+    effects: {
+      atletismo: "+1d4+1d6-1",
     },
   }
 ]
